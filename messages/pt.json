@@ -2509,6 +2509,7 @@
     "description": "Modelo de CRM para WhatsApp que você pode hospedar por conta própria."
   },
   "Currency": {
+    "XOF": "Franco CFA da África Ocidental",
     "USD": "Dólar americano",
     "EUR": "Euro",
     "GBP": "Libra esterlina",

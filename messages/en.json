@@ -2509,6 +2509,7 @@
     "description": "Self-hostable CRM template for WhatsApp."
   },
   "Currency": {
+    "XOF": "West African CFA Franc",
     "USD": "US Dollar",
     "EUR": "Euro",
     "GBP": "British Pound",
